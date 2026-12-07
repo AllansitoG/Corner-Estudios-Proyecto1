@@ -18,3 +18,7 @@
 ## 4. Conclusiones.
 - **Fortalezas y debilidades observadas:** ChatGPT destaca por su estructura dinámica, tablas/ejemplos y claridad expositiva, mientras que Claude destaca por su técnica, anticipación de casos límite y advertencias sobre efectos secundarios o estados de la aplicación.
 - **Cuándo usar cada uno:** ChatGPT resulta muy útil para aprender conceptos paso a paso o redactar explicaciones claras, pero Claude encaja especialmente bien para auditar código, revisar casos límite y afinar detalles técnicos de implementación.
+
+## 5. Comparativa en entorno de desarrollo: Cursor vs. GitHub Copilot
+- **Cursor:** Destaca por su flujo agéntico, edición multimodelo y soporte para servidores MCP (como `filesystem` en `.cursor/mcp.json`), aunque el consumo de créditos o cuotas en sesiones intensivas puede frenar el ritmo si no se controla.
+- **GitHub Copilot (en VS Code):** Integración directa en el editor, autocompletado rápido (*ghost text*) y chat contextual sobre archivos abiertos sin fricción, ideal para iterar código y revisar funciones en el día a día.

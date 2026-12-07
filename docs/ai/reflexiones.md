@@ -19,3 +19,7 @@ Esta configuración permite exponer de forma controlada el sistema de archivos l
 * **No delegar a ciegas:** El código generado por IA requiere revisión manual para detectar supuestos incorrectos (por ejemplo, intentar levantar servidores locales con `python` cuando no está instalado en la máquina) y comprobar que no rompe la persistencia en `localStorage`.
 * **Gestión de cuotas y dependencias:** Depender de un único modelo o cuota de agente puede bloquear el flujo si no se combinan técnicas (edición manual, chat estándar y control de versiones frecuente con Git).
 * **Trazabilidad con Git:** Trabajar en una rama dedicada (`feat/fase2-ia`) con commits atómicos por cada avance facilita auditar los cambios introducidos con ayuda de la IA y revertir cualquier modificación no deseada.
+
+## Reflexión final: beneficios y riesgos de la IA en el desarrollo
+- **Beneficios:** Mayor velocidad para prototipar, explorar alternativas de diseño, redactar documentación técnica y detectar detalles repetitivos o casos borde.
+- **Riesgos:** Dependencia excesiva, código plausible pero incompleto o desalineado con la arquitectura del proyecto, y posibles errores silenciosos si no se prueba y audita cada cambio manualmente. La clave está en usar la IA como apoyo y mantener siempre el criterio técnico y la revisión propia.
