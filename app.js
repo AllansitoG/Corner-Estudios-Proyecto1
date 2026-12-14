@@ -422,7 +422,7 @@ async function cargarTareasDesdeApi() {
     mostrarEstadoRed(
       "error",
       error.message ||
-        "No se pudo conectar con http://localhost:3000/api/v1/tasks. Comprueba que el servidor esté encendido."
+        "No se pudo conectar con el servidor de tareas. Comprueba que el backend esté encendido."
     );
   }
 }
